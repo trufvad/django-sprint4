@@ -149,4 +149,13 @@ dmypy.json
 media/
 
 sent_emails/
+.django-secret-key
+
+# Generated/private data and legacy resource directories kept locally.
+*.sqlite3
+*.sqlite3-*
+static/
+static-dev/
+html/
+pytest-of-*/
 
